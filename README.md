@@ -1,6 +1,7 @@
 # Assignment 1 – BMI Calculator (Node.js + Express)
 
 **Name:** Daurenbek Anuar
+
 **Group:** SE-2514
 
 ## Objective
